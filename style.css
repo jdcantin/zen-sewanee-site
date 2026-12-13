@@ -92,3 +92,5 @@ figure.wide-photo figcaption { font-family: 'Jost', sans-serif; font-size: 0.72r
 .plain-list { list-style: none; padding: 0; margin: 0 0 1.4em; }
 .plain-list li { padding: 6px 0 6px 20px; position: relative; }
 .plain-list li::before { content: "•"; color: var(--accent); position: absolute; left: 0; }
+
+.site-footer .affil{font-size:.85rem;opacity:.85;margin:0 0 .5rem}
