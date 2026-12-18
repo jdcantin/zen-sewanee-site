@@ -94,3 +94,9 @@ figure.wide-photo figcaption { font-family: 'Jost', sans-serif; font-size: 0.72r
 .plain-list li::before { content: "•"; color: var(--accent); position: absolute; left: 0; }
 
 .site-footer .affil{font-size:.85rem;opacity:.85;margin:0 0 .5rem}
+
+/* Sister-site strip */
+.sister-strip{background:#1f1f1f;color:#ddd;font-size:.8rem;text-align:center;padding:.4rem .5rem;letter-spacing:.04em}
+.sister-strip a{color:#ddd;text-decoration:none;margin:0 .9rem}
+.sister-strip a:hover{text-decoration:underline}
+.sister-strip a.here{color:#fff;font-weight:700}
